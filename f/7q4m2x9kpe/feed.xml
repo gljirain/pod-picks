@@ -6,13 +6,49 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 15:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:59:59 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Heart of Healthcare] Ending Healthcare&#x27;s Billing Wars | Machinify CEO David Pierre</title>
+      <description>WHY YOU: The other side of your denials: the CEO of the AI payment-integrity vendor that insurers use to edit and challenge claims before they are paid (and which just bought Performant) on whether AI-assisted coding on the provider side is pushing costs up, where the billions of waste actually sit, how much of improper spend is fraud versus error, the move from “payment integrity” to “payment intelligence”, and what payers must do before anyone trusts AI adjudication — i.e. the logic behind the denials your practices fight. Caveats: 35 minutes, Bessemer-hosted (Halle Tecco), no timestamps, no pricing figures in the notes.
+
+Halle Tecco talks with Machinify CEO David Pierre about why healthcare payments are so complicated, where billions of dollars of waste come from, whether AI-powered billing is making costs rise, the shift from payment integrity to payment intelligence, how much improper spending is actually fraud, and what insurers must do to earn trust in AI. Before Machinify, Pierre was COO of Signify Health through its IPO and sale to CVS Health, COO of Advance Health, and held roles at Cerner.</description>
+      <pubDate>Mon, 30 Nov 2026 14:59:59 GMT</pubDate>
+      <guid isPermaLink="false">gid://art19-episode-locator/V0/DmdHukQ6DqX9faTDFZrYscquat1CyN8v9D-n6-xZ7gU</guid>
+      <link>https://www.heartofhealthcarepodcast.com/episodes/david-pierre-machinify</link>
+      <enclosure url="https://rss.art19.com/episodes/85f57012-7a9a-42c4-b0fb-0c449bcab98d.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386" length="33575079" type="audio/mpeg"/>
+      <itunes:duration>00:34:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[Topline] 250 Agents. 2 SDRs. How GTM AI Will Crush In 2027 | Sam Blond, CEO @ Monaco</title>
+      <description>WHY YOU: An AI-services GTM story from an operator you will recognise (Brex’s former CRO, now running an AI-native company): Monaco’s CEO on an outbound motion run by roughly 250 agents and two SDRs, the ~$40K ACV price point and why he landed there, what margins and metrics an AI-native GTM company should report instead of the SaaS set, and taking on Salesforce — the clearest recent walk-through of how an AI company replaces a sales-labour budget and charges for it. Caveats: GTM tooling rather than healthcare, Pavilion operator hosts, no timestamps; 66 minutes.
+
+Sam Blond, CEO of Monaco, joins Topline to describe AI that does go-to-market work rather than assisting reps: the outbound output two SDRs get from a fleet of agents, the roughly $40K ACV price point, margins and AI-native metrics, and competing with Salesforce for the GTM stack in 2027.</description>
+      <pubDate>Mon, 30 Nov 2026 14:59:59 GMT</pubDate>
+      <guid isPermaLink="false">c138bd7c-1020-43dc-964d-ce72052634ee</guid>
+      <link>https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/250-agents-2-sdrs-how-gtm-ai-will-crush-in-2027-sam-blond-ceo-monaco</link>
+      <enclosure url="https://traffic.libsyn.com/secure/ed89b0ae-e358-414a-9719-bac1c505b717/e186-topline-long-form-audio.mp3?dest-id=3981084" length="94615488" type="audio/mpeg"/>
+      <itunes:duration>01:05:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[HealthTech Remedy] Can AI Stop Hospitals From Losing Millions? (ft. Benjamin Beadle-Ryby, co-founder of AKASA)</title>
+      <description>WHY YOU: The RCM GTM-operator episode you asked for: AKASA’s co-founder and SVP Commercial — the person who actually sells it to health systems — on fine-tuning a model per customer on about a year of that system’s own claims history, missed quality indicators on up to 10% of inpatient claims, turning ~50,000 words of documentation per stay into ICD-10/DRG codes, where human billers and coders stay in the loop, and the cost-to-collect-below-1%-by-2030 claim he sells against. Caveats: April 2026 (7 months; classic slot), three physician hosts rather than an operator host, no pricing figures in the notes; 47 minutes.
+
+Hospitals run on single-digit margins and medical billing errors quietly cost health systems millions. AKASA co-founder Benjamin Beadle-Ryby explains how generative AI is changing revenue cycle management — moving from manual coding toward an autonomous revenue cycle that cuts claim denials and recovers missed revenue: the volume of documentation a single inpatient stay produces, custom LLMs fine-tuned on a health system’s own historical data to surface missed quality indicators, the balance between automation and human oversight, and a projected cost-to-collect below 1% by 2030.</description>
+      <pubDate>Mon, 30 Nov 2026 14:59:59 GMT</pubDate>
+      <guid isPermaLink="false">8fb303ad-cb88-4bc7-9901-0764b144bb03</guid>
+      <link>https://healthtechremedy.com/episodes/can-ai-stop-hospitals-from-losing-millions-ft.-benjamin-beadle-ryby-co-founder-of-akasa</link>
+      <enclosure url="https://op3.dev/e/media.transistor.fm/8115f8a1/0ec08f1d.mp3" length="45505867" type="audio/mpeg"/>
+      <itunes:duration>2843</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[Vanguards of Healthcare] Abridge Moving AI From Scribing to Clinical Workflows</title>
       <description>WHY YOU: Abridge&#x27;s co-founder/CTO (Zack Lipton) on the thesis every AI-RCM and EHR vendor you watch is now copying: that the scribe is a wedge, not the product, and that the money is in one platform that steers documentation, billing/coding and care decisions in real time at the point of care — which is exactly the layer that decides whether a stand-alone billing or coding vendor keeps its seat. Also how a research-heavy team turned that into the category leader. Caveats: March 2026 (8 months old; classic slot), Bloomberg Intelligence analyst host, no pricing or contract figures in the notes; 52 minutes.
@@ -450,41 +486,6 @@ Legora grew from $3.5M to more than $100M in revenue in roughly a year, which th
       <link>https://podcasts.apple.com/ca/podcast/legoras-cro-%243-5m-to-%24200m-arr-the-fastest-direct/id1369291464?i=1000793478953</link>
       <enclosure url="https://pscrb.fm/rss/p/https://mgln.ai/e/p23020/www.buzzsprout.com/2090897/episodes/19918487-legora-s-cro-3-5m-to-200m-arr-the-fastest-direct-sales-motion-patrick-forquer.mp3" length="42011529" type="audio/mpeg"/>
       <itunes:duration>3106</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[The a16z Show] OpenAI: When AI Agents Use Computers Faster Than You [wildcard]</title>
-      <description>WHY YOU: Every RCM and prior-auth workflow you evaluate ends up in a payer portal or EHR screen with no API. OpenAI's computer-use team on why agents that drive software through the screen are now at a scaling point, how they are being put against legacy ERP-style systems, why the harness around the model matters more than the model, and the deterministic guardrails enterprises set around them. Lab-side and a16z-hosted, so no pricing numbers; a wildcard for the mechanics behind the next generation of back-office agents.
-
-OpenAI's Ari Weinstein and James Sun argue that computer-use agents, which operate software without APIs, are entering a scaling phase. They join a16z's Seema Amble and Fabrizio Serafini to discuss agents working with legacy ERP systems, why the harness around a model matters, and how enterprises can set deterministic guardrails. They also look ahead to agents that work in the background and adapt to users rather than requiring users to adapt to them.</description>
-      <pubDate>Wed, 28 Oct 2026 14:13:30 +0000</pubDate>
-      <guid isPermaLink="false">62b74e3f-b5e0-4b51-8d87-9d4b12ef86d1</guid>
-      <link>https://a16z.simplecast.com/episodes/openai-when-ai-agents-use-computers-faster-than-you-QLF23qpt</link>
-      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/2c129b5d-535b-4c40-a104-2d0a66853196/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&amp;awEpisodeId=2c129b5d-535b-4c40-a104-2d0a66853196&amp;feed=JGE3yC0V" length="43509665" type="audio/mpeg"/>
-      <itunes:duration>00:45:19</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Get Paid with Manny Medina] How Intercom's CFO Bet the Business on Outcome-Based Pricing</title>
-      <description>WHY YOU: The CFO who actually signed off on Intercom's per-resolution pricing for Fin, on the parts that matter to you: why a simple outcome price beat a cleverer one, how he trades model sophistication against unit economics, and how seller comp was rebuilt so reps would push the AI plan without eroding margin. The finance-side view of outcome-based pricing that the founder interviews skip.
-
-Episode 50 of Get Paid. Host Manny Medina talks with Dan Griggs, Chief Financial Officer of Intercom, about how outcome-based pricing changes the economics of AI agents, why simple pricing beats complex pricing, and the strategic decisions behind SaaS companies' shift to charging for AI-powered work. Covered: moving from perpetual licenses to subscriptions while managing debt covenants; why outcome-based pricing may be the most sustainable model for AI agents; balancing AI model sophistication against unit economics; leading with principles in uncharted markets; designing seller compensation that drives transformation without destroying margins. Griggs's background includes electrical engineering, finance rotations at AT&amp;T and Nestle, scaling Rocket Fuel from pre-IPO to over $400M in revenue, and Sitecore under private-equity ownership; at Intercom he pioneered outcome-based pricing for AI agents.</description>
-      <pubDate>Mon, 26 Oct 2026 14:14:12 +0000</pubDate>
-      <guid isPermaLink="false">https://media.fame.so/wk41n968.mp3</guid>
-      <link>https://podcasts.fame.so/e/4n9m0wvn-dan-griggs-intercom</link>
-      <enclosure url="https://media.fame.so/wk41n968.mp3" length="0" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Lifers with Christina Farr] Healthcare runs a 1980s model in 2026 | Aaron Miri, Baptist Health</title>
-      <description>WHY YOU: The buyer's side of every pitch you make: a health system's chief digital officer on which back-office roles AI has already stopped him hiring (no help-desk hire in 18 months), what it would take to get claims paid same-day, why payer friction and liability still slow deployment, and how a system decides what it will actually pay for clinical AI. Journalist-hosted, no sponsor on this one.
-
-Christina Farr talks with Aaron Miri, executive VP and chief digital and innovation officer at Baptist Health, about how AI is changing the way health systems operate and where liability, privacy law and payer friction still slow it down. Miri says Baptist hasn't hired a help desk agent in more than 18 months and expects AI to affect future hiring more than current roles, and argues for a universal patient identifier, the 'primary key' healthcare AI lacks. Timestamps: 00:00 Lead-in; 00:29 Intro; 01:22 ER experience breakdown; 03:39 Fixing intake friction; 06:26 Clinical AI shortcuts; 10:04 Liability and tort reform; 14:04 Universal patient ID debate; 20:54 Patients versus clinician AI; 24:50 Automation and admin jobs; 27:42 Automation shrinks the back office; 29:18 Claims and same-day payment; 33:20 Cutting costs without knee-jerk moves; 35:50 Profit pools and public programs; 39:06 Ending payer-provider resentment; 43:57 Free markets and funding innovation; 46:45 Paying for clinical AI; 48:26 Good-enough AI in practice; 50:59 AI risk versus the status quo; 53:03 Wrap.</description>
-      <pubDate>Mon, 26 Oct 2026 14:14:12 +0000</pubDate>
-      <guid isPermaLink="false">b6a67da8-c3a2-11f1-9a6a-3f65344c02e8</guid>
-      <link>https://www.podpage.com/secondopinion/</link>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP1775612793.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>3276</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
