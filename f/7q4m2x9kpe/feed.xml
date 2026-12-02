@@ -6,13 +6,60 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 14:59:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:27:33 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Upstarts Podcast] Abridge&#x27;s Shiv Rao: The Doctor Founder Taking On Microsoft In Healthcare AI</title>
+      <description>WHY YOU: A healthcare-AI GTM story from the CEO of the company at the top of your watch list: why selling into health systems is so hard and what Abridge did about it (23:25), the early near-failures before the ambient-scribe wave (18:48), the decision to go head-on at Microsoft/Nuance rather than around it (31:39), and how he reads the Ambience/OpenEvidence pressure now that scribing is a commodity (37:42) — the enterprise motion the AI RCM and front-office vendors you track are copying. Caveats: journalist host (Alex Konrad), no pricing or contract figures in the notes, Rippling is the show&#x27;s sponsor (not the guest), 4 months old.
+
+Abridge co-founder and CEO Shiv Rao, a practicing cardiologist, on building what he calls an AI operating system for healthcare: founded in Pittsburgh in 2018, it automates clinical documentation and billing for 300+ health systems, is valued at $5.3B and has partnered with Eli Lilly and Nvidia. The conversation covers the early AI bet before ChatGPT, lessons from IBM Watson, the difficulty of scaling in healthcare, the decision to compete with Microsoft, rising competition, partnerships with Nvidia, Anthropic and OpenAI, and Rao&#x27;s own experience navigating fertility care. Chapters: 02:16 what Abridge does for doctors, patients and hospitals; 06:39 solving the conversation problem; 10:45 from doctor to founder; 18:48 early struggles; 20:14 lessons from IBM Watson; 23:25 why selling to healthcare is hard; 31:39 going after Microsoft; 37:42 rising competition; 40:29 partnerships with Nvidia, Anthropic and OpenAI; 43:26 Rao&#x27;s personal healthcare journey.</description>
+      <pubDate>Wed, 02 Dec 2026 15:27:33 GMT</pubDate>
+      <guid isPermaLink="false">b04a1326-8643-11f1-8060-23ceaa2ac022</guid>
+      <link>https://www.upstartsmedia.com/p/podcast-abridge-shiv-rao</link>
+      <enclosure url="https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NOTDI5109462972.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>2797</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[HealthTech Remedy] The AI Fixing a $400B Healthcare Nightmare ft. Seth Cohen (President @ Cedar)</title>
+      <description>WHY YOU: Patient-pay is the part of the revenue cycle your practices lose the most on and talk about the least: Cedar&#x27;s president — its commercial lead — on why the Medicaid coverage cliff and high-deductible plans are pushing more of every bill onto the patient, how a billing vendor sells &#x27;patient financial experience&#x27; to a health-system CFO as a collections-and-margin story rather than a kindness story, and where agentic AI and virtual agents sit in the statement-to-payment flow (including finding dormant HSAs and co-pay assistance before a bill goes out). Caveats: 35 minutes, physician hosts, no pricing figures in the notes, 7 months old — a held classic-slot pick.
+
+Cedar President Seth Cohen on how AI is changing medical billing and revenue cycle management, with a focus on reducing patients&#x27; financial strain. Is it success to heal someone&#x27;s health while damaging their credit? Cohen explains how reorienting billing around the patient&#x27;s financial experience eases &#x27;financial toxicity&#x27; and also helps a health system&#x27;s bottom line; the Medicaid coverage cliff and the growth of high-deductible plans that are raising out-of-pocket costs; and how Cedar uses agentic AI, large language models and virtual agents to turn confusing statements into personalised guidance and connect patients with dormant HSAs and pharmacy co-pay assistance before a bill is sent. Includes a patient story. Resources: Cedar, KFF&#x27;s Medicaid enrollment tracker, Kora AI, KFF&#x27;s 2024 employer benefits survey, an analysis of the One Big Beautiful Bill Act and Medicaid, and the National Cancer Institute&#x27;s financial-toxicity resource.</description>
+      <pubDate>Wed, 02 Dec 2026 15:27:33 GMT</pubDate>
+      <guid isPermaLink="false">a1289b12-3502-4e42-9861-a83aff09196c</guid>
+      <link>https://healthtechremedy.com/episodes/the-ai-fixing-a-400b-healthcare-nightmare-ft.-seth-cohen-president-cedar</link>
+      <enclosure url="https://op3.dev/e/media.transistor.fm/69d4e3d7/85dcae9b.mp3" length="33843517" type="audio/mpeg"/>
+      <itunes:duration>2114</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[Lifers with Christina Farr] Patients Will Drive Healthcare AI | Ran Shaul, K Health</title>
+      <description>WHY YOU: A fresh (Dec 1) read on selling AI into health systems from a founder who does it: what buyers now demand of a vendor before they will deploy (24:52), who the buyer actually is and how that is shifting (27:58, 52:08), how to avoid pilot purgatory (42:45), the &#x27;business plan basics&#x27; he thinks most healthcare-AI companies skip (50:55), and why CMS and value-based care decide the budget (36:35). The product is clinical (PatientGPT, nurse triage) rather than back-office — which is why this is the third pick — but the buyer and pilot mechanics transfer directly to AI RCM and front-office sales. Caveats: no pricing figures in the notes; Lifers&#x27; seventh item in this feed.
+
+Christina Farr interviews K Health co-founder Ran Shaul about PatientGPT, the clinical AI running inside health systems, why healthcare is adopting AI faster than other industries, and how it could add clinician capacity. Timestamps: 1:31 Israel and the path to founding; 3:41 Israel&#x27;s medical-data founders; 6:09 learning US healthcare; 7:17 K Health&#x27;s mission; 9:49 AI adoption pace; 14:45 AI across the patient journey; 15:52 PatientGPT inside health systems; 20:12 nurse triage; 24:52 vendor demands; 27:58 buyers; 36:35 CMS and value-based care; 42:45 avoiding pilot purgatory; 47:52 Oura acquisition; 50:55 business plan basics; 52:08 future buyers; 57:52 patients driving change.</description>
+      <pubDate>Wed, 02 Dec 2026 15:27:33 GMT</pubDate>
+      <guid isPermaLink="false">36204e6c-eb60-11f1-9b65-270097c0472f</guid>
+      <link>https://www.podpage.com/secondopinion/</link>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8336482019.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3736</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[42章经] 佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 [中文] [wildcard]</title>
+      <description>WHY YOU: Wildcard, Mandarin, for the candour: 刘小排 is the rare founder who publishes his real numbers, and here he walks through how a tiny team gets to about US$1M a year with no outside money — how to get the least willing-to-pay users to pay (34:11), what to do when paying users are few and growth stalls (49:20), what profitable AI products actually solve (51:11), why most of them grew by riding a new search term (59:30), and what you compete on when everything can be reverse-engineered (1:05:32). Consumer/prosumer tools rather than services, hence wildcard — but the monetisation mechanics are the ones you argue about for AI services. 72 min, 曲凯 hosting, published Nov 28.
+
+42章经 host 曲凯 talks with Raphael AI founder 刘小排 about how app founders find PMF when funding is scarce, how they grow and monetise, and how to avoid being overtaken by foundation models. His claim: demand is everywhere, and small teams can reach roughly US$1M in annual revenue without outside funding; he frames need-finding with the Four Noble Truths (&#x27;read the scripture backwards&#x27;), with the core principle of saving yourself before saving others. Part 1, where needs come from: 04:38 why app entrepreneurship is so hard; 10:31 reading scripture backwards to find demand; 13:34 building PMF products, with examples; 20:50 &#x27;being eaten by models&#x27; as largely a non-issue; 22:51 judging which needs are worth pursuing. Part 2, five levels of finding needs: 25:41 a fast way to get positive feedback; 31:01 building for yourself vs self-indulgence; 32:44 lifestyle scenarios; 34:11 getting the least willing-to-pay users to pay; 38:35 breaking out of your circle, two examples; 41:34 what needs Musk and Hassabis serve. Part 3, distribution and monetisation: 44:51 a company&#x27;s promotion methods worth studying; 49:20 what to do when paying users are few and growth stalls; 51:11 what profitable companies actually solve; 53:46 whether &#x27;hammer looking for a nail&#x27; can work; 55:10 crowded categories; 59:30 how most profitable products grew by riding new terms; 1:01:42 current product trends; 1:05:32 competing when everything can be reverse-engineered; 1:07:36 insights from a conversation with Manus&#x27;s 肖弘; 1:09:53 a product philosophy the host has long held.</description>
+      <pubDate>Wed, 02 Dec 2026 15:27:33 GMT</pubDate>
+      <guid isPermaLink="false">6b07e403d234c4df1007d91e</guid>
+      <link>https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e</link>
+      <enclosure url="https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a" length="0" type="audio/mp4"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Heart of Healthcare] Ending Healthcare&#x27;s Billing Wars | Machinify CEO David Pierre</title>
       <description>WHY YOU: The other side of your denials: the CEO of the AI payment-integrity vendor that insurers use to edit and challenge claims before they are paid (and which just bought Performant) on whether AI-assisted coding on the provider side is pushing costs up, where the billions of waste actually sit, how much of improper spend is fraud versus error, the move from “payment integrity” to “payment intelligence”, and what payers must do before anyone trusts AI adjudication — i.e. the logic behind the denials your practices fight. Caveats: 35 minutes, Bessemer-hosted (Halle Tecco), no timestamps, no pricing figures in the notes.
@@ -438,54 +485,6 @@ Megan Struxness is Head of Payer Operations and Revenue Cycle Management at Brid
       <link>https://podcast.stedi.com/4</link>
       <enclosure url="https://media.transistor.fm/4a1c37d8/72ca3fcd.mp3" length="52906760" type="audio/mpeg"/>
       <itunes:duration>3304</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Understanding Healthcare with Zack Kanter] Credentialing explained with Varun Krishnamurthy at Assured Health</title>
-      <description>WHY YOU: An AI-native credentialing and enrollment company&#x27;s CEO on how insurers verify providers, where the bottlenecks and closed panels really are, and when outsourcing credentialing makes sense: the build-vs-buy and pricing logic for a step that gates every new provider you add.
-
-Varun Krishnamurthy is the co-founder and CEO of Assured Health, an AI-powered provider credentialing and enrollment company. He and Zack cover how insurers verify providers, credentialing bottlenecks, closed panels, and when outsourcing credentialing makes sense.</description>
-      <pubDate>Thu, 29 Oct 2026 05:43:08 GMT</pubDate>
-      <guid isPermaLink="false">5ed43034-ce99-4ccb-89f7-f79d596b8f89</guid>
-      <link>https://podcast.stedi.com/5</link>
-      <enclosure url="https://media.transistor.fm/a5e41966/7b8c7264.mp3" length="43540914" type="audio/mpeg"/>
-      <itunes:duration>2718</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Vital Signs with Jacob Effron and Nikhil Krishnan] Ep 67: Abridge Leaders on AI-Native Healthcare, Doctors Who Code, and the Future of Clinical AI</title>
-      <description>WHY YOU: Pairs with the Abridge sales-engine episode already in your feed: how an AI-native health company is run internally (15:59), where admin AI vs. clinical AI will actually make money (21:08), and Abridge&#x27;s move into payers and prior auth (24:47). Host Effron sits on Abridge&#x27;s board, so expect a friendly interview.
-
-Abridge&#x27;s CEO and a clinical scientist on AI-native company operations, doctors who code, prototypes vs production, regulation and partnerships, admin vs clinical AI, payers and prior authorization, and pre-visit workflows and triage. Chapters: (0:00) Intro (6:30) Doctors Who Code (9:07) Prototypes vs Production (15:59) AI Native Company Ops (21:08) Admin vs Clinical AI (24:47) Payers and Prior Auth (35:19) Context, Autonomy, and Demand (40:40) Pre-visit Workflows and Triage.</description>
-      <pubDate>Thu, 29 Oct 2026 05:43:08 GMT</pubDate>
-      <guid isPermaLink="false">9316f523-0f2a-43cc-afc8-6c4aabd6dd72</guid>
-      <link>https://vital-signs-e526bbac.simplecast.com/episodes/ep-67-abridge-leaders-on-ai-native-healthcare-doctors-who-code-and-the-future-of-clinical-ai-DAU2oyfg</link>
-      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/b3414ac6-61c8-4752-8722-491e1457c3bf/52447fe7-b12b-4a5c-9dea-95b1eae7c423/episodes/audio/group/29a23eff-d7dd-4560-8218-6f08ab68bedf/group-item/7771f7e5-5403-4804-ae9b-e598f68d7add/128_default_tc.mp3?aid=rss_feed&amp;feed=CC7kJR0I" length="42830876" type="audio/mpeg"/>
-      <itunes:duration>2676</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[张小珺Jùn｜商业访谈录] 130. 张月光创业两年首次访谈：妙鸭不是AI Native产品、流程到上下文设计、One Way Door和乙女游戏 [中文]</title>
-      <description>WHY YOU: Same honesty as the Liblib episode you liked: the 妙鸭 founder&#x27;s first interview in two years, admitting his breakout AI product wasn&#x27;t actually AI-native, what he got wrong about what lasts after a viral hit, and how he thinks about irreversible bets now. Over three hours, so it fits a long hike.
-
-张小珺对谈张月光（妙鸭相机创始人），创业两年后首次长访谈：妙鸭为什么不是 AI Native 产品、从流程设计到上下文设计、One Way Door 式的不可逆决策，以及新方向乙女游戏。</description>
-      <pubDate>Thu, 29 Oct 2026 05:43:08 GMT</pubDate>
-      <guid isPermaLink="false">6970c1e0109824f9e1c60e7a</guid>
-      <link>https://www.xiaoyuzhoufm.com/episode/6970c1e0109824f9e1c60e7a</link>
-      <enclosure url="https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loO-1ybVpymqgCDLe0P0iLTL9ueO.m4a" length="0" type="audio/mp4"/>
-      <itunes:duration>11640</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[The GTMnow Podcast] Legora's CRO: $3.5M to $200M+ ARR, the Fastest Direct Sales Motion | Patrick Forquer</title>
-      <description>WHY YOU: The sales-side mechanics behind the legal-AI company you track, from the CRO who took Legora from $3.5M to $200M ARR: a pilot designed so customers keep what they build (24:00), hiring 2-to-1 post-sale and the forward-deploy structure (15:30), time-to-value as the leading indicator of revenue (18:30), and the shift to consumption pricing (56:00). Chapter marks come from the feed and run slightly past the 52-minute audio, so treat them as order rather than exact. Show sponsor is Nooks, unrelated to the guest.
-
-Legora grew from $3.5M to more than $100M in revenue in roughly a year, which the show calls the fastest a direct-sales motion has gone from zero to $100M, then doubled in under six months to $200M ARR. Patrick Forquer spent seven years at Braze, from its early days through the IPO, before joining Legora, a vertical legal-AI company backed by Benchmark and Redpoint, when it was at $3.5M in revenue. He walks through that scaling journey: his three criteria for joining a company (founder, product, investors), why time-to-value is the number-one leading indicator of revenue, the pilot design that lets customers keep what they build, forward-deployed team structure, the Jude Law and Aaron Judge brand campaigns and how brand ROI was measured, the '8 Mile' approach to competitive objections, screening sales hires for AI fluency, and the move to consumption pricing. Chapters: 0:00 Intro; 1:08 Leaving Braze for Legora at $3.5M; 1:40 The three criteria; 4:30 Assessing a founder; 6:40 Advice for operators joining AI-native companies; 9:10 Early days and first US pipeline; 12:00 From $3.5M to over $100M; 13:10 The two biggest GTM unlocks; 15:30 Hiring 2-to-1 post-sale and forward-deploy structure; 18:30 Time-to-value as the leading indicator; 21:00 Forward-deployed engineers for your own product; 24:00 Pilot design; 28:00 Shipping cadence; 30:00 A full sales tech-stack overhaul mid-scale; 32:30 The Jude Law campaign; 36:00 The Aaron Judge and Yankees partnership; 38:30 Measuring brand ROI; 47:00 What a great AE at Legora does differently; 50:00 Screening for AI fluency; 52:00 Competitive objections and the '8 Mile' framework; 56:00 The shift to consumption pricing; 58:00 Rapid fire. Hosted by Sophie Buonassisi (GTMfund). Sponsored by Nooks.</description>
-      <pubDate>Wed, 28 Oct 2026 14:13:30 +0000</pubDate>
-      <guid isPermaLink="false">Buzzsprout-19918487</guid>
-      <link>https://podcasts.apple.com/ca/podcast/legoras-cro-%243-5m-to-%24200m-arr-the-fastest-direct/id1369291464?i=1000793478953</link>
-      <enclosure url="https://pscrb.fm/rss/p/https://mgln.ai/e/p23020/www.buzzsprout.com/2090897/episodes/19918487-legora-s-cro-3-5m-to-200m-arr-the-fastest-direct-sales-motion-patrick-forquer.mp3" length="42011529" type="audio/mpeg"/>
-      <itunes:duration>3106</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
