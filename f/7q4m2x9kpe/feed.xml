@@ -6,13 +6,25 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 15:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:12:46 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Heart of Healthcare] Is Healthcare the Ultimate Test for AI? | Ankit Jain</title>
+      <description>WHY YOU: The CEO of Infinitus — the AI voice-agent company on your GTM watch list that runs benefit-verification and prior-auth calls to payers end to end — on the GTM strategies and lessons learned selling that into providers, payers and pharma (15:20), how it deepens engagement inside healthcare workflows once the first call type works (17:52), what it took to make an agent survive a 35-minute payer call without drifting (04:55), where defensibility sits when every lab ships voice (08:12, 10:30, 19:33), and what enterprises now demand on security, governance and near-zero hallucination before they buy (20:42). Caveats: 32 minutes, Bessemer-hosted (Steve Kraus), no pricing or contract figures in the notes, and it is 10 months old — a held classic-slot pick taken because every regular source was dry this run and the closer matches had no reachable audio.
+
+Steve Kraus sits down with Ankit Jain, co-founder and CEO of Infinitus Systems, on why voice-based AI has spread so quickly through healthcare operations, what is actually working in practice, and where the hype outruns reality. Ankit shares six years of lessons from building AI agents that handle 35-minute medical calls end to end, and predictions for 2026 and 2027 as enterprises try to build their own agents: healthcare&#x27;s continued reliance on phones, faxes and portals; keeping AI on track during long, high-stakes calls; enterprise expectations around security, governance and near-zero hallucination; and why providers, payers and pharma adopt AI for different workflows. Infinitus serves a large share of the Fortune 50; Ankit previously founded Quettra, helped launch Google Play and Cuil, and co-founded Google&#x27;s Gradient Ventures. Chapters: 01:38 Introduction to Ankit Jain and Infinitus Systems; 02:54 The journey into healthcare entrepreneurship; 03:55 Inspiration behind Infinitus and its mission; 04:55 Evolution of AI in healthcare communications; 08:12 Navigating competition in the AI healthcare space; 10:30 Defensibility and product development insights; 14:00 AI&#x27;s role in enhancing healthcare accessibility; 15:20 Go-to-Market strategies and lessons learned; 17:52 Deepening engagement in healthcare workflows; 19:33 Competitive dynamics in healthcare AI; 20:42 Addressing industry concerns and challenges; 22:14 The need for industry self-regulation; 23:40 Navigating consumer privacy and AI interactions; 25:27 The future of jobs in healthcare AI; 28:30 The evolution of healthcare AI; 29:37 Lessons for entrepreneurs in healthcare.</description>
+      <pubDate>Fri, 04 Dec 2026 15:12:46 GMT</pubDate>
+      <guid isPermaLink="false">gid://art19-episode-locator/V0/6KfIFJsPoClkGQio92f0s92Iag7MZDpHD87l9xh6Q3o</guid>
+      <link>https://podcasts.apple.com/us/podcast/is-healthcare-the-ultimate-test-for-ai-ankit-jain/id1575404727?i=1000745706644</link>
+      <enclosure url="https://rss.art19.com/episodes/7f26c03e-beb5-4745-8878-1142696459d4.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386" length="31086968" type="audio/mpeg"/>
+      <itunes:duration>00:32:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Upstarts Podcast] Abridge&#x27;s Shiv Rao: The Doctor Founder Taking On Microsoft In Healthcare AI</title>
       <description>WHY YOU: A healthcare-AI GTM story from the CEO of the company at the top of your watch list: why selling into health systems is so hard and what Abridge did about it (23:25), the early near-failures before the ambient-scribe wave (18:48), the decision to go head-on at Microsoft/Nuance rather than around it (31:39), and how he reads the Ambience/OpenEvidence pressure now that scribing is a commodity (37:42) — the enterprise motion the AI RCM and front-office vendors you track are copying. Caveats: journalist host (Alex Konrad), no pricing or contract figures in the notes, Rippling is the show&#x27;s sponsor (not the guest), 4 months old.
@@ -473,18 +485,6 @@ Jeffery Liu, co-founder and co-CEO of Assort Health, on specialty-specific AI vo
       <link>https://podcasters.spotify.com/pod/show/pearhealthcareplaybook/episodes/Lessons-from-Jeffery-Liu--Co-Founder-and-Co-CEO-of-Assort-Health--on-Fixing-the-Front-Door-of-Healthcare-with-AI-Agents-e3g6qiq</link>
       <enclosure url="https://anchor.fm/s/14477228/podcast/play/116664346/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F0e5d4a2c-42bc-6343-c6a0-e81d5ec69625.mp3" length="101142848" type="audio/mpeg"/>
       <itunes:duration>2528</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Understanding Healthcare with Zack Kanter] Payer enrollment with Megan Struxness at Bridge</title>
-      <description>WHY YOU: The provider-side plumbing you run every day, from the head of payer ops and RCM at Bridge: how payer contracting and enrollment actually work, superbills and out-of-network claims, the limits of eligibility checks, how Bridge offers guaranteed payment, and how it gets providers enrolled and billing in about 45 days. Directly comparable to Klarity&#x27;s own provider onboarding.
-
-Megan Struxness is Head of Payer Operations and Revenue Cycle Management at Bridge, a healthcare platform that helps providers get credentialed, enrolled with payers and paid. Zack and Megan cover payer contracting, superbills, out-of-network claims, eligibility limits, guaranteed payment and onboarding providers in 45 days.</description>
-      <pubDate>Thu, 29 Oct 2026 05:43:08 GMT</pubDate>
-      <guid isPermaLink="false">26b728a3-f186-49f7-9499-24958e0d4064</guid>
-      <link>https://podcast.stedi.com/4</link>
-      <enclosure url="https://media.transistor.fm/4a1c37d8/72ca3fcd.mp3" length="52906760" type="audio/mpeg"/>
-      <itunes:duration>3304</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
