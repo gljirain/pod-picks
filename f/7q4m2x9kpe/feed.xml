@@ -6,13 +6,36 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 14:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:57:11 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Crew Podcast] How I Built Legora&#x27;s GTM Motion To A $1B+ Valuation w/ Patrick Forquer, SVP Global Revenue @ Legora</title>
+      <description>WHY YOU: A second Legora GTM-leader episode after the CRO one you flagged: the SVP of Global Revenue (ex-Braze, early days through IPO) on how selling AI differs from selling SaaS (06:50), why the &#x27;last mile&#x27; of deployment decides vertical-AI deals (12:00), how deal velocity and buyer expectations changed with AI (18:00), discovery and change management when MEDDICC is not a process (26:00), the Snowflake &#x27;Make It Snow&#x27; playbook (34:00), and the PLG-vs-enterprise false tension (42:00). $1B+ Series C, no pricing or ARR figures. Caveats: recruiting-firm host (Crew), 10.5 months old — taken as the classic slot after three dry runs; skip 02:30 and 55:00 (personal/basketball).
+
+Patrick Forquer is the SVP of Global Revenue at Legora, one of the leading players in the AI-native legal tech space, coming off a recent Series C raise to value the company at over a billion dollars. Before Legora, Patrick spent 7 years at Braze (formerly AppBoy) from the early days through IPO, leaving as the AVP of sales. He started his career as a BDR at Yext during the 2008 financial crisis, worked at Intralinks, then moved to Cloud Sherpas, managing their Google Cloud relationship before the Accenture acquisition. He was also CRO at Jacquard, an early generative AI company. Topics: how selling AI differs from selling SaaS; the &#x27;last mile&#x27; problem in vertical AI and why deployment decides deals; faster deal velocity and buyer expectations; why MEDDICC isn&#x27;t a sales process, and how discovery has changed; the false tension between PLG and enterprise sales; lessons from Chris Degnan&#x27;s book Make It Snow on Snowflake&#x27;s GTM; why now is a strong time to be a seller. Chapters: 00:00 Intro and background; 02:30 Meeting his wife at Memory Motel in Montauk; 04:30 Path from BDR at Yext to SVP at Legora; 06:50 Selling SaaS vs. AI; 12:00 The last mile problem in vertical AI sales; 18:00 How deal velocity has changed with AI; 26:00 Discovery, change management, and MEDDICC; 34:00 Make It Snow and Snowflake&#x27;s GTM playbook; 42:00 PLG vs. enterprise; 55:00 Basketball talk: Jalen Brunson, the Knicks, and NYC sports; 58:00 Creative ways to get a response.</description>
+      <pubDate>Wed, 09 Dec 2026 14:57:11 GMT</pubDate>
+      <guid isPermaLink="false">dbf88dc7-894c-4480-8328-a3ecc4763f02</guid>
+      <link>https://podcasters.spotify.com/pod/show/vibescaling/episodes/How-I-Built-Legoras-GTM-Motion-To-A-1B-Valuation-w-Patrick-Forquer--SVP-Global-Revenue--Legora-e3e1bg0</link>
+      <enclosure url="https://anchor.fm/s/10b15181c/podcast/play/114387904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-22%2F416618712-44100-2-5c595d038a54d.mp3" length="59804524" type="audio/mpeg"/>
+      <itunes:duration>01:02:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[张小珺商业访谈录] 153. 和曾鸣聊产业史观：残酷的真相、会消亡的公司、优秀≠卓越、“OAI、Anth大概率不是原生时代大赢家” [中文] [wildcard]</title>
+      <description>WHY YOU: Wildcard, Mandarin, held since October and finally added: 曾鸣 (ex-Alibaba chief strategy officer, 湖畔 co-founder) applies three decades of platform history to the AI era — why the brutal rules of industry cycles still hold (03:08), why new platforms never come from the old ones (39:53), which kinds of company get eliminated when agents do the work (1:06:15), 优秀≠卓越 and the &#x27;strategy generation system&#x27; (1:31:10, 1:38:17), and why no incumbent — OpenAI and Anthropic included — is safe (2:02:48). Not healthcare and not pricing mechanics, hence wildcard; it is the framework for judging whether an AI-services company is building a platform or a vanishing firm. 154 min — pick chapters.
+
+今天的嘉宾是战略学家曾鸣教授。曾教授曾经是阿里巴巴集团总参谋长，也参与过两所商学院创建（长江商学院和湖畔），但他更令人熟悉的身份是：一名对企业战略有许多深度思考的研究者。本期节目是曾鸣教授关于AI时代和新范式的完整思考，并与互联网历史上的关键转折点相对照，其中包含多个非共识判断。时间轴：00:03:08 来自商业规律的残酷真相；00:39:53 新平台不来自旧平台；01:06:15 “公司”要被淘汰；01:31:10 优秀≠卓越；01:38:17 战略生成系统；02:02:48 没有巨头是安全的；02:18:01 创造就是“无中生有”。主持：张小珺。</description>
+      <pubDate>Wed, 09 Dec 2026 14:57:11 GMT</pubDate>
+      <guid isPermaLink="false">6a97f287f03e74ee6b03ea5b</guid>
+      <link>https://www.xiaoyuzhoufm.com/episode/6a97f287f03e74ee6b03ea5b</link>
+      <enclosure url="https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/luZvhPtdKotbkVR-SHFRKVVUiM2P.m4a" length="0" type="audio/mp4"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Crew Podcast] How Harvey Scaled GTM to an 11B Valuation w/ Rob Saliterman, VP of Sales @ Harvey</title>
       <description>WHY YOU: The AI-services GTM episode you asked for more of after the Legora CRO one: Harvey&#x27;s VP of Sales on being hired before any AEs existed and working deals himself (17:14), what a Harvey AE looks like when the buyer is a non-technical lawyer and how the hiring profile changed from 10 to 100 reps (21:05, 27:18), pipe-gen discipline and why distraction kills more pipeline than ICP (29:59), tying every demo to a filing the lawyer actually worked on (36:44), rev ops as an early hire (40:05), the early &#x27;no champion, no deal&#x27; exceptions that became long-term logos or regrets (44:34), hiring management consultants alongside AEs for change management (49:49), and the managing-partner test (52:00) — 1,000+ customers, no pricing figures. Caveats: the host is a GTM recruiting firm, it is 6 months old, and the chapter marks run past the 49-minute audio, so they may be offset.
@@ -462,29 +485,6 @@ Harry Stebbings interviews Satya Nadella, CEO of Microsoft (34 years at the comp
       <guid isPermaLink="false">6a1e4022ac7bdb080c348b41</guid>
       <link>https://www.xiaoyuzhoufm.com/episode/6a1e4022ac7bdb080c348b41</link>
       <enclosure url="https://media.xyzcdn.net/60502e253c92d4f62c2a9577/ljlaTRJiMRLNBe_LUqmAt0C74Xo6.m4a" length="0" type="audio/mp4"/>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[42章经] 一个 AI 创始人的虚荣心、装，和愚昧之巅｜对谈 invoko.ai 创始人梦琪 [中文] [wildcard]</title>
-      <description>WHY YOU: Candor in the Liblib mould: a founder who raised money, hit the &#x27;peak of ignorance&#x27; and then the valley of despair as coding models got strong, walks through three pivot decisions that sounded coherent and were wrong — vertical agents (08:45), over-serving professional users (11:40), the wrong scenario (12:28) — asks whether many vertical-agent products are really staged for investors (17:30), contrasts two AI software business models, high-spend operations vs the gym model (18:45), and argues ToB isn&#x27;t worth founding a company for (22:48). No revenue numbers and consumer-leaning, hence the wildcard tag, but it is the counter-case to every vertical-agent pitch you hear.
-
-42章经主播曲凯对谈 invoko.ai 创始人梦琪（前字节跳动）。02:54 去年融到大钱的创业者该不该敬 Manus 一杯；03:45 三四月份一度觉得做软件是疯了；05:17 AI Coding 已经这么强，为什么跑出来的产品这么少；08:26 复盘转型路上的错误决策：08:45 ① 做垂直 Agent，11:40 ② 过度服务专业用户，12:28 ③ 选错场景；17:08 垂直 Agent 的两个结构性困境，17:30 很多 AI 产品是不是只是做给投资人看的场景；18:45 AI 软件的两种商业模式：高投入运营 vs 健身房模式；21:18 效率工具能否提供情绪价值，Steam 给我的启发；22:48 对我来说 ToB 不是值得创业的方向；24:44 吐槽创始人的虚荣心、装和愚昧之巅；28:36 看过美国 ToB 打法后对美国创业生态祛魅；30:21 AI Coding 越强，我越敬畏软件；35:58 消费产品把一件事做好就有价值；39:07 一个粗暴但有效的用户调研方法；44:00 AI 可能彻底颠覆&#x27;拿着锤子找钉子&#x27;；51:02 传播乐观：软件仍有巨大潜力；55:38 抵制 AI 圈的&#x27;全球首个 xxx&#x27;和番茄小说式话术；57:41 上一个产品回答的是讨好市场的证明题，现在想回答真正的开放题；1:01:37 灵魂拷问：离开字节创业后悔吗；1:05:00 创业不该过度依赖左脑。约 69 分钟。</description>
-      <pubDate>Fri, 30 Oct 2026 14:23:43 GMT</pubDate>
-      <guid isPermaLink="false">6a100e7da7621e15d0c88337</guid>
-      <link>https://www.xiaoyuzhoufm.com/episode/6a100e7da7621e15d0c88337</link>
-      <enclosure url="https://media.xyzcdn.net/648b0b641c48983391a63f98/lsI79O-Z19zPlvmqdBpZnEOGPk3F.m4a" length="0" type="audio/mp4"/>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Lenny&#x27;s Podcast] Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan Ramanujam</title>
-      <description>WHY YOU: The standard reference on how AI companies should charge, from the pricing advisor behind 400+ companies: how AI pricing differs (27:35), handling pilots that never convert (31:33), choosing the AI pricing model (38:58), and how to set up outcome-based pricing (44:48). The framework to judge every pricing story in your feed.
-
-Madhavan Ramanujam (Simon-Kucher; Monetizing Innovation / Scaling Innovation) on pricing AI products. (04:30) Core thesis (09:20) Common traps (12:06) Beautifully simple pricing (15:00) Negotiations (27:35) How AI pricing is different (31:33) Handling POCs (38:58) Choosing the AI pricing model (43:13) Current trends (44:48) Outcome-based models (50:23) Packaging (53:40) Pricing axioms.</description>
-      <pubDate>Thu, 29 Oct 2026 05:58:13 GMT</pubDate>
-      <guid isPermaLink="false">lenny-168109183</guid>
-      <link>https://www.lennysnewsletter.com/p/pricing-and-scaling-your-ai-product-madhavan-ramanujam</link>
-      <enclosure url="https://api.substack.com/feed/podcast/168109183/e5dd8ad18d55b14bcc357c7e9e5e3c65.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>4303</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
