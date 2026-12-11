@@ -6,13 +6,25 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 14:57:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:15:44 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The GTMnow Podcast] How Wispr Flow Went from Viral App to 270 of the Fortune 500 | Dan Miller-Smith (CRO, Wispr Flow)</title>
+      <description>WHY YOU: The profile you asked for more of after the Legora CRO episode: a CRO at an AI-native company walking through the first-90-days mechanics with numbers — the 5-15-30 plan (13:20), ripping out the CRM and rebuilding pricing in under 20 days (17:05), network recruiting at 70/30 for the first sellers (18:35), the two golden productivity indicators (21:20), layering enterprise sales onto a self-serve motion (25:05), and when to hire the first salesperson (28:15). Context: revenue up ~20x in a year, 270 of the Fortune 500, $280M raised at $2B in August. Caveats: Wispr Flow is an AI product (voice dictation), not services-as-software, so no outcome-pricing or margin mechanics; 40 minutes; host-level Zero sponsor read as on the other GTMnow episodes. Sole pick this run — the stronger healthcare items (Cohere Health CEO on prior auth, Ambience outcome contracts) still have no reachable audio.
+
+Wispr Flow&#x27;s revenue grew about 20x over the past year; the app is used across 270 of the Fortune 500, users have dictated over 60 billion words, and in August the company raised $280M at a $2B valuation. Dan Miller-Smith is the CRO building Wispr&#x27;s enterprise motion, after serving as SVP of Global Sales at Procore through its IPO and Head of Revenue at Watershed. He covers why he is building sales a third time and why Wispr Flow, how 200+ creators let enterprise sales skip the education phase, keeping go-to-market in sync with AI-native shipping speed, his first 90 days, hiring the first sellers, sales productivity, layering enterprise on self-serve, building a moat in voice, and the future of the keyboard. Chapters: 00:00 Intro; 01:07 Why build sales a third time, and why Wispr Flow; 03:15 How to spot founders who won&#x27;t lose the will to fight; 05:00 Biggest surprises: shipping in hours, and the brand pull; 06:50 How 200+ creators let enterprise sales skip the education phase; 08:15 Why at least one founder should be a content creator; 10:20 Keeping go-to-market in sync with AI-native shipping speed; 13:20 Dan&#x27;s first 90 days: the 5-15-30 plan; 17:05 Ripping out the CRM and rebuilding pricing in under 20 days; 18:35 Hiring the first sellers: network recruiting at 70/30; 21:20 Sales productivity and the two golden indicators; 23:25 Why EPD and the field have to stay coupled; 25:05 Layering enterprise sales on a self-serve motion; 28:15 When to hire your first salesperson, and who; 30:45 Building a moat in voice, and why you need your own model; 33:15 The future of the keyboard: 50 to 70% of comms by voice; 34:50 Dan&#x27;s favorite workflow and organizational memory; 37:40 The best advice Dan ever got. Sponsor: Zero (AI-agent CRM replacement; 30 days free for GTMnow listeners). Transcripts at gtmnow.com/tag/podcast/.</description>
+      <pubDate>Fri, 11 Dec 2026 15:15:44 GMT</pubDate>
+      <guid isPermaLink="false">Buzzsprout-20247070</guid>
+      <link>https://www.buzzsprout.com/2090897/episodes/20247070-how-wispr-flow-went-from-viral-app-to-270-of-the-fortune-500-dan-miller-smith-cro-wispr-flow</link>
+      <enclosure url="https://pscrb.fm/rss/p/https://mgln.ai/e/p23020/www.buzzsprout.com/2090897/episodes/20247070-how-wispr-flow-went-from-viral-app-to-270-of-the-fortune-500-dan-miller-smith-cro-wispr-flow.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>2444</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Crew Podcast] How I Built Legora&#x27;s GTM Motion To A $1B+ Valuation w/ Patrick Forquer, SVP Global Revenue @ Legora</title>
       <description>WHY YOU: A second Legora GTM-leader episode after the CRO one you flagged: the SVP of Global Revenue (ex-Braze, early days through IPO) on how selling AI differs from selling SaaS (06:50), why the &#x27;last mile&#x27; of deployment decides vertical-AI deals (12:00), how deal velocity and buyer expectations changed with AI (18:00), discovery and change management when MEDDICC is not a process (26:00), the Snowflake &#x27;Make It Snow&#x27; playbook (34:00), and the PLG-vs-enterprise false tension (42:00). $1B+ Series C, no pricing or ARR figures. Caveats: recruiting-firm host (Crew), 10.5 months old — taken as the classic slot after three dry runs; skip 02:30 and 55:00 (personal/basketball).
@@ -474,17 +486,6 @@ Harry Stebbings interviews Satya Nadella, CEO of Microsoft (34 years at the comp
       <link>https://thetwentyminutevc.libsyn.com/20vc-satya-nadella-on-open-vs-closed-models-who-wins-whether-to-trust-frontier-model-providers-why-companies-need-to-own-their-own-intelligence-the-importance-of-verticalisation-from-chips-to-models-and-more</link>
       <enclosure url="https://traffic.libsyn.com/secure/thetwentyminutevc/Satya_Nadella__Microsoft.mp3?dest-id=240976" length="25050065" type="audio/mpeg"/>
       <itunes:duration>26:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[十字路口Crossing] OpenAI 和 Anthropic 共同看好的 FDE：AI 时代的新岗位出现，旧分工松动｜对谈 Rolling AI [中文]</title>
-      <description>WHY YOU: The services-as-software question from the vendor&#x27;s side of the table: two ex-BCG consultants who run an FDE-style AI services firm open with their revenue, profit and headcount (01:08), explain why AI sells as labor rather than software and why FDEs look like HR business partners placing &#x27;digital employees&#x27; (02:19), lay out the three ways implementations die — CEO expectations, IT-led instead of business-led, incentives that don&#x27;t change (32:01) — and close on whether the model is &#x27;Service as Software&#x27; or &#x27;Result as a Service&#x27;, one-client-per-industry exclusivity, and why FDE firms may suit being owned rather than VC-funded (49:08). Listener comments dispute the firm&#x27;s client count and scale, so treat the numbers as claims.
-
-主播 Koji 对谈 Rolling AI 合伙人阿甘和刘开，聊 OpenAI 与 Anthropic 同日宣布的 FDE（前线部署工程师）岗位与企业 AI 落地的生意。01:08 快问快答：背景、公司、收入、利润、团队规模、过往经历；02:19 AI 是劳动力而非软件，FDE 像 HRBP 把&#x27;数字员工&#x27;放进企业，为何离开 BCG，MBB 在中国民企遇到的问题；08:22 第一个案例：乳企用 AI agent 服务约 600 万用户，营养师与目标用户之间约 200 倍的供给缺口，最难的是找到好的人类专家来训练 AI；19:58 FDE 要完成业务融合、知识治理、系统打通才能离场，好的 FDE 兼具问题诊断、人机协作和快速原型能力；25:09 SOP 意味着慢，总部从控制转向赋能，管理层级会被压缩；28:21 企业失败不是因为没用新技术——技术只占 AI 落地的不到三分之一；32:01 三种失败模式：CEO 期望不切实际、IT 主导而非业务主导、激励机制没有随技术改变；43:29 应届生能提供什么，如何判断商业 sense；46:49 实验室为何入场 FDE：数据与行业知识缺口是模型落地的主要障碍，ToB 本质是服务生意，JV 为何采用 PE 式结构；49:08 商业模式：FDE 公司更适合被 VC 持有而非被 VC 投资，一个行业只服务一家，未来是 Service as Software 还是 Result as a Service。约 55 分钟。</description>
-      <pubDate>Fri, 30 Oct 2026 14:23:43 GMT</pubDate>
-      <guid isPermaLink="false">6a1e4022ac7bdb080c348b41</guid>
-      <link>https://www.xiaoyuzhoufm.com/episode/6a1e4022ac7bdb080c348b41</link>
-      <enclosure url="https://media.xyzcdn.net/60502e253c92d4f62c2a9577/ljlaTRJiMRLNBe_LUqmAt0C74Xo6.m4a" length="0" type="audio/mp4"/>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
