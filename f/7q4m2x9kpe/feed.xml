@@ -6,13 +6,49 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 15:14:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:54:08 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[Lifers with Christina Farr] Why a hospital CEO wants fewer ER visits | Warner Thomas, Sutter Health</title>
+      <description>WHY YOU: The buyer&#x27;s side of the AI-RCM pitch, three days old and with numbers: the CEO of a 3.6M-patient health system on 16–17% of claims being denied and what he thinks insurers are doing (18:15), denials as an education gap (13:40), why Medicare&#x27;s math no longer works (16:12), why every hospital &#x27;takes a pay cut every day&#x27; (08:17), hospital margins vs pharma and device margins (23:02), and the question you sell into directly — whether AI-powered billing is driving costs up on both sides (25:53). Farr pushes. Not an AI operator and no pricing mechanics; skip the Allina deal (30:04) and the hypertension program (42:43) if short on time.
+
+In this episode of Lifers, Christina Farr sits down with Warner Thomas, President and CEO of Sutter Health, a Northern California system serving about 3.6 million patients. Thomas explains what is driving rising healthcare costs — Medicare enrollment growth, wage increases, drug and device price hikes — and covers claim denials, Medicare&#x27;s financial outlook, why hospitals should not fear losing ER visits, a remote blood-pressure program, the planned combination with Allina Health, and an overhyped-or-underhyped round. Timestamps: (0:31) Intro; (1:50) Sutter Health by the numbers: 3.6M patients; (3:21) Serving Silicon Valley, Medicaid and rural California; (5:31) Inside Sutter&#x27;s financials; (8:17) Why every hospital takes a pay cut every day; (10:55) The ER as primary care; (13:40) Denials and the healthcare education gap; (16:12) Why Medicare&#x27;s math doesn&#x27;t work anymore; (18:15) 16–17% of claims denied: Warner on insurers; (23:02) Hospital margins vs. pharma and med device margins; (23:26) Why rural hospitals need health systems; (25:53) Is AI-powered billing driving up costs?; (30:04) Expanding into the Midwest with Allina Health; (34:31) Should health systems compete with AI-first primary care startups?; (39:34) Changing how clinicians work; (42:43) Getting 80% of hypertension patients under control; (46:16) "I want to lose ER visits"; (47:35) Overhyped or underhyped?; (50:41) Wrap</description>
+      <pubDate>Fri, 18 Dec 2026 14:54:08 GMT</pubDate>
+      <guid isPermaLink="false">b893506a-f57e-11f1-90de-f704ec46cef9</guid>
+      <link>https://www.podpage.com/secondopinion/</link>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP9598117809.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3101</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[Understanding Healthcare with Zack Kanter] Patient referrals with Dr. Will Morris at Tennr</title>
+      <description>WHY YOU: A watch-list company from the inside, at the workflow level: Tennr&#x27;s CMO (ex-Google CMO, ex-hospital CIO, practicing hospitalist) with a host who built Stedi and pushes on mechanics — why referrals vanish into a black hole (11:13), what closing the referral loop is worth to each party (13:34), what a Tennr implementation actually looks like (34:01), whether Epic shops already have this solved (36:44), and the one thing he would change about RCM (40:11). Nine months old and no pricing, but it is the most concrete account of the patient-orchestration product you will get until a Tennr CRO episode exists.
+
+Dr. Will Morris is Chief Medical Officer at Tennr, a practicing hospitalist, a former hospital CIO and a former Chief Medical Officer at Google. The episode covers how Tennr manages the referral lifecycle from the receiving provider&#x27;s side, why so many patient referrals get lost, and how intelligent triage and closed-loop communication can match patients to the right provider at the right time. Timestamps: 00:00 Introduction; 01:47 What does Tennr do?; 02:42 What is the self-pay referral experience like?; 05:48 Is waiting for "Dr. Famous" always the right move?; 06:24 Formal vs. informal referrals; 11:13 Why do referrals disappear into a black hole?; 13:34 How does closing the referral loop benefit everyone?; 17:41 Can Tennr solve the Dr. Famous wait time problem?; 24:44 What is "The Goal" and why does it apply to healthcare?; 34:01 What does a Tennr implementation look like?; 36:44 Do Epic health systems already have this solved?; 40:11 If you could change one thing about RCM, what would it be?</description>
+      <pubDate>Fri, 18 Dec 2026 14:54:08 GMT</pubDate>
+      <guid isPermaLink="false">8b3df6e3-4e31-4cfc-8edf-3067cb1db610</guid>
+      <link>https://podcast.stedi.com/6</link>
+      <enclosure url="https://media.transistor.fm/608e8045/f8b6b37a.mp3" length="41359458" type="audio/mpeg"/>
+      <itunes:duration>2582</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[Lenny&#x27;s Podcast] Inside tech&#x27;s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval) [wildcard]</title>
+      <description>WHY YOU: How services-as-software actually gets delivered: the founding deployed engineer at Serval (AI-native ServiceNow challenger, $3B+, employee #8, has never hired a PM) on what the deployment org looks like (20:14), which companies suit the FDE model (30:13), building without a central PM (44:02), when to build vs push back on a customer request (56:47), and pilots as proof (01:13:31). Career-heavy in places (breaking in 37:29, are PMs at risk 31:58) — skip those; 94 min; WorkOS and DX sponsor reads.
+
+Jack Gaul is Lead Deployed Software Engineer at Serval, an AI-native challenger to ServiceNow valued at over $3 billion; he joined as employee number eight and helped build its forward-deployed engineering org (Serval has never hired a product manager). The conversation covers what a forward deployed engineer does, why demand for the role is surging (job postings up 400% in the past year), the core skills it takes, how to say no to customers, and why moving into deployment may be a strong move for PMs. Chapters: 00:00 Teaser; 01:17 Why FDE is the fastest-growing role; 03:53 What an FDE is; 07:41 Why FDE demand is surging; 14:02 Building is easy, building the right thing is hard; 17:01 Traits of a great FDE; 20:14 Inside Serval&#x27;s deployment org; 22:32 Deployment strategists vs PMs; 27:09 Engineering during the AI shift; 30:13 Which companies suit this model; 31:58 Whether PMs are at risk; 37:29 Breaking into the role; 40:45 A day in the life; 44:02 Building without a central PM; 53:33 Who the model suits; 56:47 Build or push back on a request; 01:04:49 The hardest role to hire for; 01:10:06 Counter-excavation; 01:13:31 Pilots as proof; 01:16:36 Matching rigor to the work; 01:23:35 The future of jobs; 01:25:16 Lightning round and closing thoughts. Sponsors: WorkOS, DX.</description>
+      <pubDate>Fri, 18 Dec 2026 14:54:08 GMT</pubDate>
+      <guid isPermaLink="false">substack:post:225823589</guid>
+      <link>https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role</link>
+      <enclosure url="https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225823589/297e90c7ab707445f816611b1ebb93ab.mp3" length="89990233" type="audio/mpeg"/>
+      <itunes:duration>5624</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[20VC] 20VC: $100M ARR in Under 12 Months: Inside Factory&#x27;s Enterprise Sales Playbook | How to Close Bigger Deals &amp; Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory</title>
       <description>WHY YOU: The CRO-walkthrough profile you asked for more of after the Legora one, three days old and with numbers: the CRO of an AI-coding-agent company that hit $100M ARR in 11 months on why he pays full commission acceleration even on a nine-figure deal (09:00), $1.2M AI sales reps and what a seller is actually worth (08:00), enterprise reps carrying 1–5 accounts vs 100–150 for mid-market (25:00), landing seven figures and building the next upsell (27:00), quotas rising 30–40% as comp shifts from the land deal to post-sale token consumption, monthly instead of quarterly targets because consumption speeds revenue recognition, and &#x27;raw pipeline is bullshit&#x27; forecasting from time-weighted qualified pipe (33:00). Not healthcare and not services-as-software, but the consumption-tied comp mechanics are the closest thing to an outcome-pricing playbook from a seller&#x27;s chair. Caveats: ~62 min; the first chapter is the Chris Degnan advisor-poaching drama (04:30), skip it; fields come from the show&#x27;s own libsyn page because the feed was unreachable (no duration tag).
@@ -449,41 +485,6 @@ Medical coding is a mandatory workflow: no code, no claim, no payment. The US is
       <link>https://podcasters.spotify.com/pod/show/brett49/episodes/How-Arintra-built-a-100-pilot-success-rate-by-leading-with-ROI-in-autonomous-medical-coding--Nitesh-Shroff-e3i7sr1</link>
       <enclosure url="https://anchor.fm/s/10d840d10/podcast/play/118796577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-21%2F889dea50-9edd-5a55-a697-4c9790058537.mp3" length="22938611" type="audio/mpeg"/>
       <itunes:duration>00:19:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[十字路口Crossing] AI 下半场，不会只剩一个超级模型｜对谈 Kevin Ding：Pyromind 创始人/CEO [中文] [wildcard]</title>
-      <description>WHY YOU: The FDE-economics question from a founder&#x27;s side of the table, in Mandarin: a post-training-as-a-service (RLaaS) startup on why forward-deployed work is unavoidable at entry and how it declines (10:16), how to get industrial clients to calculate ROI (22:13), the three criteria for accepting an enterprise request (23:22), how two FDEs support a dozen-plus B2B clients and which work gets pulled into product (34:02), whether the company earns more or less as models need less training (38:20) and why AI ToB can make ROI legible where Chinese SaaS could not (40:58). Industrial RL rather than healthcare and no numbers in the notes, hence the wildcard; pairs with the Rolling AI FDE episode already in your feed.
-
-Kevin Ding is founder and CEO of Pyromind, an RL-as-a-service company that recently closed an angel round (Hillhouse, Baidu Ventures, Banchi, Atypical). The show notes present AutoRL — an automated loop of training, rewards, feedback, deployment and data reflow — as the main bet, with use cases in industrial quality inspection, process-parameter optimisation, GUI agents and coding agents, and PyroDash, a hybrid architecture pairing a 4B worker model with a strong base model. Timestamps: 00:23 quick-fire (background, company stats); 01:55 why the endgame looks like a swarm of agents, not one super model; 03:44 why RSI mattered this year; 05:21 which half of the problem RLaaS solves; 08:32 selecting customers suited to AutoRL; 10:16 why FDE work is unavoidable at first and declines later; 22:13 helping industrial clients calculate ROI; 23:22 three criteria for accepting an enterprise request; 26:29 cost, efficiency and privacy trade-offs; 27:03 how PyroDash coordinates models; 29:23 problems harnesses cannot solve; 34:02 how two FDEs support a dozen-plus clients and what moves into product; 38:20 whether Pyromind earns more or less as models need less training; 40:58 why AI ToB can make ROI clear despite the difficulty of Chinese SaaS; 42:06 could cloud providers absorb Pyromind; 47:47 why demand will not consolidate into one base model.</description>
-      <pubDate>Mon, 09 Nov 2026 15:01:38 GMT</pubDate>
-      <guid isPermaLink="false">6a90fc5e1352af56ff3d48af</guid>
-      <link>https://www.xiaoyuzhoufm.com/episode/6a90fc5e1352af56ff3d48af</link>
-      <enclosure url="https://media.xyzcdn.net/60502e253c92d4f62c2a9577/lsQ-rKE8nfRBI5xaLGst3A8uncfD.m4a" length="0" type="audio/mp4"/>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Sourcery] Commure Hits $7B Backed by GC, Sequoia, Morgan Stanley</title>
-      <description>WHY YOU: The P&amp;L of an AI-native RCM company from the CEO running the largest one: 85%+ of revenue-cycle work now completes with no human in the loop, ARR has doubled three years running across 500+ organizations and 3,000+ care sites, and he explains why point-solution AI vendors &#x27;will be gone in three years&#x27;, how General Catalyst&#x27;s Customer Value Fund finances the health-system sales motion, and what the Augmedix and Summa Health deals were for. Sourcery&#x27;s written companion to this episode adds the margin split (SaaS high-80s/90s vs full-cycle RCM high-60s in implementation, mid-70s at steady state) — the reference numbers for every contingency or percent-of-collections AI RCM pitch you evaluate. Held since the 10-29 extra batch; the anchor feed finally resolved this run. Host Molly O&#x27;Shea is a VC-adjacent interviewer, but this is the CEO talking numbers.
-
-Tanay Tandon, co-founder and CEO of Commure, on the company&#x27;s $70M raise at a $7B post-money valuation led by General Catalyst, with Sequoia, Morgan Stanley and Kirkland &amp; Ellis participating; $750M raised to date. Commure runs inside 500+ healthcare organizations and 3,000+ care sites and completes 85%+ of revenue cycle work without a human in the loop. Founded when Tandon was 18 from a Stanford dorm; now 1,200 employees and ARR doubled three years running. Topics: General Catalyst&#x27;s Customer Value Fund, why platforms beat point solutions, the Augmedix acquisition, the Summa Health partnership, and the path to an IPO. 57 minutes.</description>
-      <pubDate>Fri, 06 Nov 2026 15:07:11 GMT</pubDate>
-      <guid isPermaLink="false">f45f3cc7-a407-47ed-a50c-c74bbc9f613e</guid>
-      <link>https://podcasters.spotify.com/pod/show/sourcery/episodes/Commure-Hits-7B-Backed-by-GC--Sequoia--Morgan-Stanley-e3jja0o</link>
-      <enclosure url="https://anchor.fm/s/f192713c/podcast/play/120219096/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F424465595-44100-2-93c02b3be7edd.mp3" length="54833736" type="audio/mpeg"/>
-      <itunes:duration>00:57:07</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Lifers with Christina Farr] Healthcare AI needs humans | Microsoft&#x27;s Peter Lee &amp; Seattle Children&#x27;s Chris Longhurst</title>
-      <description>WHY YOU: The buyer&#x27;s-side answer to the question under every scribe and back-office pitch: a children&#x27;s-hospital CEO and Microsoft&#x27;s health-AI lead on why ambient scribes still lack a clean financial win (09:27), where the back-office cost curve actually bends (21:36), which admin jobs change and what skills replace them (23:12), the copilot-to-agent step (30:11) and the three Cs — competence, communication, character — that keep humans in the loop (36:25). Calibration for how a health-system buyer will score the ROI slide of any AI RCM or front-office vendor. Held since 10-26 for a missing enclosure; the megaphone feed finally gave it up this run. Journalist-hosted; a Granola ad read at 18:09, unrelated to the guests.
-
-Christina Farr hosts Peter Lee (Microsoft) and Chris Longhurst (CEO, Seattle Children&#x27;s) on where healthcare AI really stands versus the hype: why ambient scribes lack a clear financial win, Longhurst&#x27;s prediction that within 3-5 years an AI-aided physician assistant could match top general pediatricians, the competence/communication/character test for keeping humans in the loop, and Lee&#x27;s worry that AI gets used to dodge accountability. Timestamps: 00:00 Lead in; 00:28 Intro; 01:23 Massive moment; 04:01 ER reality; 06:12 Upskilling; 07:13 Tech CEOs; 09:27 Scribe costs; 13:43 Hierarchy; 15:23 Workforce; 18:09 Sponsor; 18:55 Training; 21:36 Back office; 23:12 Admin skills; 27:50 Self-driving; 30:11 Agents; 32:59 Clinical autonomy; 36:25 Humans in loop; 39:27 Accountability; 41:37 Frontier models; 46:35 Interoperability; 47:53 Wrap. Sponsor: Granola.</description>
-      <pubDate>Fri, 06 Nov 2026 15:07:11 GMT</pubDate>
-      <guid isPermaLink="false">274712b8-aace-11f1-9614-e7bf1d13b086</guid>
-      <link>https://www.podpage.com/secondopinion/</link>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6964975395.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>2952</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
