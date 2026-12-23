@@ -6,13 +6,25 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 14:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:56:12 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Beat (HLTH)] Candid Health CEO Nick Perry on Preventing Billing Errors Before Claims Go Out</title>
+      <description>WHY YOU: The AI-RCM operator view you keep hunting for, six days old and with the numbers that matter for your work: Candid Health&#x27;s CEO on the &#x27;touchless claim rate&#x27; as the metric an AI billing platform should be judged on (some customers at 97–98%, billing teams cut 40%), why bolting AI agents onto legacy billing software does not move that number, why getting paid across 1,000+ payers with unpublished and shifting rules (self-funded employer plans especially) is the real problem, and where agents actually earn their keep — the residual ~2% of claims: denial research, eligibility checks, with every fix fed back upstream. Also the candor marker you like: he and his co-founder spent about 18 months working as medical billers, calling payers and handling denials, before building. Honest grade: strong on topic and recency; short (20 min) and the host is HLTH&#x27;s conference podcast rather than a sharp operator interviewer; no pricing mechanics.
+
+Nick Perry, CEO and Co-Founder of Candid Health, joins HLTH&#x27;s The Beat. Perry studied at Stanford and spent five years at Palantir building its commercial healthcare division before founding Candid Health; early on, he and his co-founder worked as medical billers to learn claims and denials firsthand. Things you&#x27;ll learn: why medical billing consumes so much provider effort across more than 1,000 insurers with changing, often unpublished rules; why adding AI agents to outdated billing software does not fix the problem; why measuring a &#x27;touchless claim rate&#x27; and preventing errors before claims go out matters more than chasing denials after the fact; and where AI agents are most useful — the remaining edge cases such as researching denials and checking eligibility. Resources: Nick Perry on LinkedIn, Candid Health (joincandidhealth.com), HLTH events.</description>
+      <pubDate>Wed, 23 Dec 2026 14:56:12 GMT</pubDate>
+      <guid isPermaLink="false">afdd57e5-a9f3-4752-8dcd-a81a54310217</guid>
+      <link>https://hlth-matters.simplecast.com/episodes/candid-health-ceo-nick-perry-on-preventing-billing-errors-before-claims-go-out-yvWZVHpy</link>
+      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/53cc916b-8a9b-45a0-880f-d184ba4965ca/4638d5bd-a632-4fc4-86b6-fd564a6f868d/episodes/audio/group/1fda5679-5178-4885-aed1-b253ec9cf45e/group-item/7b43dae6-0180-46ec-866a-892edae24fd4/128_default_tc.mp3?aid=rss_feed&amp;feed=F2qS_sm2" length="18948640" type="audio/mpeg"/>
+      <itunes:duration>1184</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[AI in the Real World (Foundation Capital)] Making healthcare move faster (Trey Holterman, Co-founder &amp; CEO, Tennr)</title>
       <description>WHY YOU: The Tennr CEO you have wanted on the feed for months, in the candid register you asked for: how a first-time founder over-built in isolation, then over-accommodated customers, and what the refocus that produced PMF cost in revenue (03:20), why selling into healthcare was worth the pain (11:30), what it actually takes to get AI to work inside a health system&#x27;s workflow (16:21), the industry-level context graph behind referral and intake automation (17:44), and how the patient-flow company runs itself on AI (24:27). Seven months old and investor-hosted, so a classic slot; no pricing mechanics — the value is the founder&#x27;s honesty about the early failures.
@@ -473,18 +485,6 @@ Episode 5 of Rounds. Christina Farr and healthcare analyst Stephanie Davis open 
       <link>https://podcast.latepost.com/186</link>
       <enclosure url="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/d6d09ee5-d5cf-4b6b-97b3-6fcd4957f063.mp3" length="70614158" type="audio/mpeg"/>
       <itunes:duration>1:13:17</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[A Product Market Fit Show] He had paying customers before he even incorporated, then hit $1M ARR in a year and raised a $19M Series A. | Rahul Shivkumar, Co-Founder of Assured</title>
-      <description>WHY YOU: The healthcare version of the Legora CRO episode you asked for. Assured does AI credentialing and payer enrollment (the product side is already in your feed via Kanter); this is the sales motion, with numbers: two customers signed before the company was incorporated and four new logos in one week (02:21), starting at the front door of the revenue cycle (11:36), the ROI math and where it falls flat (21:28), $1M ARR in a year and how one small logo opens a whole specialty (30:25), six human BDRs at 150–200 calls a day and 8% pickup beating AI SDRs (34:27), and discovery-before-demo lifting close rate from 18% to 40% (48:20). Host Pablo Srugo is a VC, but the numbers are the founder&#x27;s. Held since 11-06 for a missing audio URL; the buzzsprout feed exposed it this run.
-
-Rahul ran a sleep clinic that lived on insurance paperwork, sold it, and built the tool he wished he had. Two customers signed before incorporation; $1M ARR within a year; a $19M Series A. The episode covers why the team chose six human BDRs over AI SDRs, how running discovery before demos raised the close rate, and why landing one small customer can open an entire medical specialty. Chapters: 00:00 Intro; 02:21 Four new customers in one week; 05:14 From Dawn Health to Assured; 11:36 Starting at the front door of revenue cycle; 18:00 Human in the loop, 100% accuracy; 21:28 The ROI math, and when it falls flat; 30:25 $1M ARR and the power of one logo; 34:27 Why human BDRs beat AI SDRs; 48:20 Discovery before the demo; 51:27 Getting stalled deals over the line.</description>
-      <pubDate>Mon, 09 Nov 2026 15:01:38 GMT</pubDate>
-      <guid isPermaLink="false">Buzzsprout-19904768</guid>
-      <link>https://pmfshow.substack.com/p/he-had-paying-customers-before-he-461</link>
-      <enclosure url="https://www.buzzsprout.com/1889238/episodes/19904768-he-had-paying-customers-before-he-even-incorporated-then-hit-1m-arr-in-a-year-and-raised-a-19m-series-a-rahul-shivkumar-co-founder-of-assured.mp3" length="41017252" type="audio/mpeg"/>
-      <itunes:duration>3414</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
