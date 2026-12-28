@@ -6,13 +6,25 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:56:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:58:12 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Crew Podcast] Why AI Hasn&#x27;t Cracked Enterprise Sales &amp; How to Hire Top 1% Reps w/ Hannah Willson, CRO @ Nooks [wildcard]</title>
+      <description>WHY YOU: A CRO walkthrough with numbers, from the chair you asked for more of — and from an AI-sales-tool vendor&#x27;s own CRO admitting what AI has not done for enterprise sales: why Nooks plans for 125% quota attainment and where the 80% plan figure comes from (05:05, 07:26), building pipeline to carry that plan (09:21), why AI hasn&#x27;t cracked enterprise sales (15:40), the one metric that shows a team is AI-capable (17:57), practice bots that shorten ramp (18:56), getting 96% of emails sent unedited (29:39), proactive agents and the future AE role (31:16), and — directly for you — why health tech was the hardest sell of her career (36:23). Wildcard: AI sales tooling, not healthcare or services-as-software, and no pricing mechanics; recruiting-firm host with show-level sponsor reads (Rox, Attio, Metaview — unrelated to the guest). Thirteen days old, 44 min.
+
+Hannah Willson is CRO at Nooks, where the sales team is doubling; the team plans for 125% quota attainment and AEs average 115%. When she joined as CRO she left quotas unchanged and treats winning as a hiring and retention strategy. She started as a research associate at CEB on the Challenger Sale team, then worked at Zenefits, Rainforest QA and Modern Health, and was an early Nooks customer and advisor before becoming CRO. Topics: why AI hasn&#x27;t yet cracked enterprise sales, what makes her pick up a cold call, and why she thinks AI will match an average rep within a couple of years. Chapters: 00:00 teaser; 01:40 welcome; 02:56 from a college career fair to the Challenger Sale team; 05:05 why Nooks plans for 125% attainment; 07:26 where the 80% plan figure comes from; 09:21 building enough pipeline to support the plan; 11:24 what makes her answer a cold call; 13:49 why the outreach bar keeps rising; 15:40 why AI hasn&#x27;t cracked enterprise sales; 17:57 a metric that shows a team is AI-capable; 18:56 shortening ramp time with practice bots; 21:07 execution, context and the learning loop; 24:47 hiring a remote sales team; 27:44 cold calling across industries; 29:39 getting 96% of emails sent unedited; 31:16 proactive agents and the future AE role; 36:23 why health tech was the hardest sell; 40:58 an interview question that bothers her. Presented by Rox; also sponsored by Attio and Metaview.</description>
+      <pubDate>Mon, 28 Dec 2026 14:58:12 GMT</pubDate>
+      <guid isPermaLink="false">ba5b96b8-d478-4556-9f77-142da4bc2846</guid>
+      <link>https://podcasters.spotify.com/pod/show/vibescaling/episodes/Why-AI-Hasnt-Cracked-Enterprise-Sales--How-to-Hire-Top-1-Reps-w-Hannah-Willson--CRO--Nooks-e3uahio</link>
+      <enclosure url="https://anchor.fm/s/10b15181c/podcast/play/131466264/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439500968-44100-2-6b56ba1603b9c.mp3" length="42143241" type="audio/mpeg"/>
+      <itunes:duration>00:43:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Beat (HLTH)] Candid Health CEO Nick Perry on Preventing Billing Errors Before Claims Go Out</title>
       <description>WHY YOU: The AI-RCM operator view you keep hunting for, six days old and with the numbers that matter for your work: Candid Health&#x27;s CEO on the &#x27;touchless claim rate&#x27; as the metric an AI billing platform should be judged on (some customers at 97–98%, billing teams cut 40%), why bolting AI agents onto legacy billing software does not move that number, why getting paid across 1,000+ payers with unpublished and shifting rules (self-funded employer plans especially) is the real problem, and where agents actually earn their keep — the residual ~2% of claims: denial research, eligibility checks, with every fix fed back upstream. Also the candor marker you like: he and his co-founder spent about 18 months working as medical billers, calling payers and handling denials, before building. Honest grade: strong on topic and recency; short (20 min) and the host is HLTH&#x27;s conference podcast rather than a sharp operator interviewer; no pricing mechanics.
@@ -473,18 +485,6 @@ Episode 5 of Rounds. Christina Farr and healthcare analyst Stephanie Davis open 
       <link>https://www.podpage.com/secondopinion/</link>
       <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP2852158687.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>3199</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[晚点聊 LateTalk] 186: Anthropic招股书丨"银行也有百亿预算"，与Fusion Fund张璐聊大企业在想什么 [中文] [wildcard]</title>
-      <description>WHY YOU: The demand side of AI-services pricing, in Mandarin: Fusion Fund&#x27;s 张璐, drawing on a CTO/CIO network at 40-plus large companies, on what enterprise buyers actually budget for AI, whether they have seen returns yet, why reworking a workflow takes years rather than quarters, and where back-office agents in regulated industries such as finance, legal and healthcare are getting money (42:00, 45:29). Pricing and growth at 08:05. Investor-side and framed around the Anthropic S-1 rather than an operator with numbers, hence the wildcard: held for three runs as the Mandarin fallback for a thin batch, and this batch is thin.
-
-晚点聊主播程曼祺对话 Fusion Fund 联合创始合伙人张璐。她在硅谷投资 B2B 科技 11 年，维护着一个覆盖 40 多家全球大公司 CTO、CIO 的 CXO 网络。本期聚焦大企业对 AI 和 token 的真实需求：客户在想什么、在用什么场景、回报是否已经兑现、新的增长出现在哪里。章节：Anthropic 从非共识押注走向主流（估值、收入增速、员工锁定设计、早期投资人与竞争格局）；08:05 定价与增长；coding 之外：Anthropic 能否成为企业 agent 平台、财富 500 强为何把 AI 列为优先事项、改造工作流为何以年计；29:11 是否会有第二个 coding 量级的突破；42:00 金融、法律、医疗等行业的采用情况；45:29 强监管行业的后台 agent 创业机会，以及 AI for science 在药物研发中的应用；59:28 长期算力承诺的风险、中型公司转售 GPU、更清晰的监管对企业采用的作用。结论：需求是关键变量。</description>
-      <pubDate>Wed, 11 Nov 2026 15:05:52 GMT</pubDate>
-      <guid isPermaLink="false">d6d09ee5-d5cf-4b6b-97b3-6fcd4957f063</guid>
-      <link>https://podcast.latepost.com/186</link>
-      <enclosure url="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/d6d09ee5-d5cf-4b6b-97b3-6fcd4957f063.mp3" length="70614158" type="audio/mpeg"/>
-      <itunes:duration>1:13:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
