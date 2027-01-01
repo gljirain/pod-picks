@@ -6,13 +6,37 @@
     <atom:link href="https://gljirain.github.io/pod-picks/f/7q4m2x9kpe/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>AI-curated episodes on AI in healthcare operations and AI-services business models.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 14:58:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:53:50 GMT</lastBuildDate>
     <itunes:author>Podcast Curator</itunes:author>
     <itunes:owner><itunes:name>Podcast Curator</itunes:name></itunes:owner>
     <itunes:image href="https://gljirain.github.io/pod-picks/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[The Crew Podcast] How to Sell AI Into Health Systems &amp; Hire Reps Who Can Close w/ Jon Corn, CRO @ Assort Health</title>
+      <description>WHY YOU: The healthcare-AI CRO walkthrough you asked for after the Legora episode — and the first one to surface in twelve runs: Assort Health&#x27;s CRO (ex-Samsara, where revenue went from ~$70M to $1.7B during his tenure; ex-Oracle sales manager of the year) on what selling AI into hospital systems actually takes — why a deal needs ~3 champions to qualify and ~18 by contract (13:56), how buyers&#x27; AI anxiety shapes the sale (15:12), whether reps need healthcare experience (18:23), keeping rejected candidates warm and resume signals (21:48, 24:28), a 20/60/20 rule for AI in a sales org (26:38), turning around an underperforming team (35:50) and what happens when product bets miss (40:50). Two days old, 48 min. Same recruiting-firm host and show-level sponsor reads (Rox, Metaview) as the other Crew items; no pricing mechanics in the notes.
+
+Jon Corn is CRO at Assort Health, an AI company for patient scheduling, referrals and intake that recently raised a Series C led by Menlo Ventures at a $1.2B valuation. Before Assort he was at Samsara as it grew from roughly $70M to $1.7B in revenue, and at Oracle, where he was named Application Sales Manager of the Year; he began his career selling insurance, making 200–250 cold calls a day. The episode covers why a hospital deal needs about three champions to qualify and around eighteen by contract, how AI anxiety shapes healthcare buying, what he looks for when hiring reps, and his turnaround of an underperforming Samsara team. Chapters: 00:00 Cold open; 01:40 Welcome; 04:44 Why Assort; 09:58 What Assort does; 13:56 Selling into hospital systems; 15:12 Buyers and AI anxiety; 18:23 Do reps need healthcare experience; 21:48 Keeping rejected candidates warm; 24:28 Resume signals; 26:38 20/60/20 rule for AI; 29:11 From cold calls to Oracle; 33:50 Oracle&#x27;s sales culture; 35:50 Samsara turnaround; 40:50 When product bets miss; 45:17 Sales teams he admires. Presented by Rox; also sponsored by Metaview.</description>
+      <pubDate>Fri, 01 Jan 2027 14:53:50 GMT</pubDate>
+      <guid isPermaLink="false">8f925fa6-9942-43fd-8ba4-a1a5fe55241b</guid>
+      <link>https://podcasters.spotify.com/pod/show/vibescaling/episodes/How-to-Sell-AI-Into-Health-Systems--Hire-Reps-Who-Can-Close-w-Jon-Corn--CRO--Assort-Health-e3vca1p</link>
+      <enclosure url="https://anchor.fm/s/10b15181c/podcast/play/132572665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440988274-44100-2-4e6b376e7dcff.mp3" length="45931205" type="audio/mpeg"/>
+      <itunes:duration>00:47:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>[Raising Health (a16z)] The AI-Native Health Plan | UnitedHealth Group&#x27;s Dan Kueter</title>
+      <description>WHY YOU: The buyer&#x27;s side of every prior-auth pitch you make, paired with the Assort CRO episode above: UnitedHealth Group&#x27;s chief commercial officer on the stated goal of eliminating 30% of prior authorizations and what a &#x27;touchless&#x27; PA looks like, why AI only makes care cheaper once it does things the system could not do before (not just automating today&#x27;s admin), self-funded plans reaching smaller employers, and personal AI agents as a new front door that pushes insurers to meet patients there. Honest grade: held two runs as a near-miss — one hard number, conference-stage with an a16z GP, vision-level rather than operator candor — added now because payer-side PA strategy is directly your work. 38 min, Nov 5.
+
+Can AI make healthcare cheaper? UnitedHealth Group Chief Commercial Officer Dan Kueter thinks it can, possibly within a single-digit number of years, but only once AI goes beyond automating current administrative work and enables things the system could not do before. Speaking with a16z General Partner Julie Yoo at a16z BUILD, he discusses the shift in employer-sponsored health insurance, why self-funded plans are becoming available to smaller employers, and how AI is changing underwriting, distribution and consumer navigation. They also cover UnitedHealthcare&#x27;s goal of eliminating 30% of prior authorizations, what a &#x27;touchless&#x27; version of that process might look like, and how personal AI agents could become a new entry point to healthcare that pushes insurers to meet consumers where they already are.</description>
+      <pubDate>Fri, 01 Jan 2027 14:53:50 GMT</pubDate>
+      <guid isPermaLink="false">54d4af5c-9b80-4fe5-b07f-a49b3dc4f84c</guid>
+      <link>https://raisinghealth.simplecast.com/episodes/the-ai-native-health-plan-unitedhealth-groups-dan-kueter-EZxTuARW</link>
+      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/d1df597a-30d8-4cae-bb4c-22a8ec496e6d/episodes/68a2d994-29ab-4679-a5d8-a38811cbfb55/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=d1df597a-30d8-4cae-bb4c-22a8ec496e6d&amp;awEpisodeId=68a2d994-29ab-4679-a5d8-a38811cbfb55&amp;feed=BXDamaKF" length="36874981" type="audio/mpeg"/>
+      <itunes:duration>00:38:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>[The Crew Podcast] Why AI Hasn&#x27;t Cracked Enterprise Sales &amp; How to Hire Top 1% Reps w/ Hannah Willson, CRO @ Nooks [wildcard]</title>
       <description>WHY YOU: A CRO walkthrough with numbers, from the chair you asked for more of — and from an AI-sales-tool vendor&#x27;s own CRO admitting what AI has not done for enterprise sales: why Nooks plans for 125% quota attainment and where the 80% plan figure comes from (05:05, 07:26), building pipeline to carry that plan (09:21), why AI hasn&#x27;t cracked enterprise sales (15:40), the one metric that shows a team is AI-capable (17:57), practice bots that shorten ramp (18:56), getting 96% of emails sent unedited (29:39), proactive agents and the future AE role (31:16), and — directly for you — why health tech was the hardest sell of her career (36:23). Wildcard: AI sales tooling, not healthcare or services-as-software, and no pricing mechanics; recruiting-firm host with show-level sponsor reads (Rox, Attio, Metaview — unrelated to the guest). Thirteen days old, 44 min.
@@ -461,30 +485,6 @@ Exa recently crossed $100M ARR after growing roughly 10x a year for nearly three
       <link>https://www.buzzsprout.com/2090897/episodes/20026841-inside-exa-s-run-to-100m-arr-building-google-for-ai-agents-marcus-holm-cro-exa</link>
       <enclosure url="https://pscrb.fm/rss/p/https://mgln.ai/e/p23020/www.buzzsprout.com/2090897/episodes/20026841-inside-exa-s-run-to-100m-arr-building-google-for-ai-agents-marcus-holm-cro-exa.mp3" length="44718693" type="audio/mpeg"/>
       <itunes:duration>3373</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[BUILDERS] Why winning the C-suite is not enough in healthcare AI | James Bates</title>
-      <description>WHY YOU: A 21-minute practice-side GTM brief from the CEO of AdviNow Medical, which sells billing, claims and compliance automation to small and mid-size practices, i.e. the buyer you sell to. The claims to test against your own motion: a stopwatch-and-spreadsheet Six Sigma analysis that found physicians spending about 70% of their time on billing and compliance rather than medicine; practices moving from low-single-digit to roughly 35% profitability after onboarding (his figure, unverified); growth that is 100% referral-driven because the profitability change sells itself; and the title lesson that a CEO signing over the CTO&#x27;s objection creates a saboteur, so the champion below the C-suite has to be won before the signature. Caveats: an agency-produced founder show with a sponsor read, no pricing or ARR, and the profitability number is vendor talk. Held from the 11-09 run; BUILDERS&#x27; second item in two batches.
-
-AdviNow Medical automates the non-physical work of a medical practice with four AI systems covering diagnostic reasoning, treatment planning, billing and claims, and legal and compliance review. CEO James Bates came into healthcare intending to buy practices and changed course after a stopwatch-and-spreadsheet lean analysis of how physicians actually spend their day, which put roughly 70% of their time on billing and compliance. Topics: the practice evaluations, sequencing which work to automate first, identifying the intelligence a workflow needs before building it, choosing the first customer, profitability-driven referral growth, change management inside practices, why winning the CEO is not enough if the people below resist, and the AI roll-up thesis. Formerly published as Category Visionaries (Front Lines Media); ends with a sponsor credit for the Front Lines studio.</description>
-      <pubDate>Wed, 11 Nov 2026 15:05:52 GMT</pubDate>
-      <guid isPermaLink="false">60e761dc-7c54-47d1-a277-4f94365ce28a</guid>
-      <link>https://podcasters.spotify.com/pod/show/brett49/episodes/Why-winning-the-C-suite-is-not-enough-in-healthcare-AI--James-Bates-e3re1cr</link>
-      <enclosure url="https://anchor.fm/s/10d840d10/podcast/play/128435035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F91f0ec1f-39db-aa2e-dc0a-7991180a6f47.mp3" length="25831933" type="audio/mpeg"/>
-      <itunes:duration>00:21:31</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>[Lifers with Christina Farr] Rounds: Take the Money and R1, Megan Scheffel, Dan Bise, and Jeremy Friese</title>
-      <description>WHY YOU: The acquirer&#x27;s side of AI-RCM M&amp;A. R1, one of the largest outsourced revenue-cycle operators and freshly taken private by CD&amp;R and TowerBrook, explains through its EVP of strategy why it bought Phare Health and Humata Health and how Humata&#x27;s prior-authorization platform is meant to cut downstream payer denials; then Humata founder Jeremy Friese says what set R1 apart from the other bidders and why he sold rather than kept building. Useful for your own map of who ends up owning prior auth and denials work, and what a strategic buyer pays for. Caveats: a Rounds episode, so it opens with headlines (Oura&#x27;s S-1, SVB&#x27;s exits report) before the interviews; sponsored by SVB, whose healthcare head is one of the three guests; no timestamps; six weeks old. Held since the 10-26 run; Lifers&#x27; fourth item in this feed.
-
-Episode 5 of Rounds. Christina Farr and healthcare analyst Stephanie Davis open with the week&#x27;s headlines, including Oura&#x27;s S-1 (about $1.4B in revenue) and a former Anthropic researcher&#x27;s warning to the BBC, then bring in three guests. Megan Scheffel, head of life science and healthcare at SVB, walks through SVB&#x27;s Healthcare Investments and Exits report: fewer specialised funds behind the fundraising slowdown, deal volume at a multi-year low with total dollars steady, investors favouring proven commercial viability, and the split between a record biopharma M&amp;A year and a healthtech market with strong IPO performance but few listings. Dan Bise, EVP of strategy and corporate development at R1, explains the thesis behind CD&amp;R and TowerBrook&#x27;s take-private, R1&#x27;s shift to an AI-native, technology-first approach to revenue-cycle automation, the acquisitions of Phare Health and Humata Health, and how Humata&#x27;s prior authorization platform reduces downstream payer denials. Jeremy Friese, founder and CEO of Humata Health, explains what set R1 apart from other potential acquirers and why he chose to sell. Sponsored by Silicon Valley Bank.</description>
-      <pubDate>Wed, 11 Nov 2026 15:05:52 GMT</pubDate>
-      <guid isPermaLink="false">331ac94e-bca9-11f1-b722-f7c83af72d96</guid>
-      <link>https://www.podpage.com/secondopinion/</link>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/RINTP2852158687.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>3199</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
